@@ -54,7 +54,7 @@ const SECTIONS: Clause[] = [
   { id: "risks", title: "Ways to lose a balance", clauses: [...LOSSES] },
   { id: "token", title: `The ${BRAND.symbol} token`, clauses: [
     "The app works without it. It gives no share, no income and no claim against the team.",
-    <>The only correct address is the one on <Link className="nd-link" href="/token">the token page</Link>. While that page says TBA, there is none.</>,
+    <>The only correct address is the one on <Link className="nd-link" href="/token">the token page</Link>.</>,
   ] },
   { id: "contact", title: "Contact", clauses: [CONTACT, REPORTS] },
   { id: "changes", title: "Changes and the end of the site", clauses: [

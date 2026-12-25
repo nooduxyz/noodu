@@ -147,7 +147,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$NOODU is the NOODU token on Robinhood Chain. It has not launched and has no address yet; when it does, the address appears on https://noodu.xyz/token first. Nothing in the app needs it, and it has no promised value. Token features (Concept, not built): a lower fee for payouts if a later stage has a fee, larger files in one go, and extra features for teams. Withdrawals will never depend on holding a token.
+$NOODU is the NOODU token on Robinhood Chain. Its only address is [`0xc08b379a853730040a8D123CEcF6Bd9084B7741A`](https://robinhoodchain.blockscout.com/token/0xc08b379a853730040a8D123CEcF6Bd9084B7741A), also shown on https://noodu.xyz/token. Nothing in the app needs it, and it has no promised value. Token features (Concept, not built): a lower fee for payouts if a later stage has a fee, larger files in one go, and extra features for teams. Withdrawals will never depend on holding a token.
 
 ## Deploy your own
 

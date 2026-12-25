@@ -3,7 +3,7 @@
 // explorer link derive from it. Anything that is not a 0x + 40 hex address is treated as "not launched yet".
 
 /** Contract address of the $NOODU token on Robinhood Chain. Any value that is not an address reads as "not launched yet". */
-const CA: string = "TBA";
+const CA: string = "0xc08b379a853730040a8D123CEcF6Bd9084B7741A";
 
 /** True once the domain serves this site. While false, pages carry noindex. */
 export const DOMAIN_LIVE = true;
