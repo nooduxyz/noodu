@@ -1,0 +1,46 @@
+{
+ "circuits": {
+  "transfer": {
+   "gates": 47977,
+   "dyadic": 65536
+  },
+  "payout": {
+   "gates": 64449,
+   "dyadic": 65536
+  }
+ },
+ "files": {
+  "transfer.json": {
+   "bytes": 1438856,
+   "sha256": "1d437ffdf6385213619210018cb1803356660cc30e73d1a2104d2efaed396647"
+  },
+  "transfer.vk": {
+   "bytes": 1888,
+   "sha256": "e294a0fb4cd72847d74cdd458cd31a637cb955e6a329af814e741f138e6f5009"
+  },
+  "payout.json": {
+   "bytes": 2076462,
+   "sha256": "e2eeff2eb8f7ae53ea962c742102f3ecd682c786d985965a07790fd71ccf1093"
+  },
+  "payout.vk": {
+   "bytes": 1888,
+   "sha256": "559cba9d0577c4aad09504bffd8d950394a21c7f4212e87a83c32451fe745cce"
+  },
+  "crs.bin": {
+   "bytes": 4194304,
+   "sha256": "fad8203ae1fd103658d4bb33b2b4cf126a28352b5de4684737cff23cc15fb94b"
+  },
+  "g2.bin": {
+   "bytes": 128,
+   "sha256": "01797bfc4de5a96f0e516a9ea4537d18786dc30cb991aca4274c95822b69c32f"
+  },
+  "bb.wasm.gz": {
+   "bytes": 3104475,
+   "sha256": "76f63a0d6698d43df19e4598c1eb67170d9993c9db2dc990ccd17a99d04c457a"
+  },
+  "bb-threads.wasm.gz": {
+   "bytes": 3071390,
+   "sha256": "671175bcf36a8db3d1d0f2f259f495d4af93d772e623c3ec74fa94ae008ce6f7"
+  }
+ }
+}

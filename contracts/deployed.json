@@ -1,0 +1,8 @@
+{
+ "PoseidonT3": {"address": "0xe8d334faea75e1d4a7f15af0b08e15a26a70d2a7","tx": "0xc25235bc2f3979f138de88783e930e9c22e6d6ed07fa9cad190c6fcced50df1f","block": 146215747},
+ "RelationsLib": {"address": "0x5302c294023f337b9e5077b7ba3a5b3272efe2b8","tx": "0xb4a9c0d37573e675ea794c1f87bf752de82b6094d683a39a71d71b17af8bfbc7","block": 146215826},
+ "ZKTranscriptLib": {"address": "0x7240e2996d36f36d05fa742f8d9aa52c5742e483","tx": "0x856631035b04d048724589072df9c3b97a5eedd21430ba6ed98e46f9e543428b","block": 146215902},
+ "NooduTransferVerifier": {"address": "0x40b7dec3d91bc3a812b759bbef7e4bd6d089a315","tx": "0x4b8afe5279d425d15d014bc8846a14184c3ae47cb66febaa2f0218acf2904364","block": 146215965},
+ "NooduPayoutVerifier": {"address": "0xba195e63a5476315d901341c00e3180fb699fa9f","tx": "0xd5bae03521f904cc577428ef2a587bd6c7980c428b98eb4960388975fd95d406","block": 146216026},
+ "NooduPool": {"address": "0x7b88f8404c8ab7d5c44e681ba561081c21bc9753","tx": "0xdb6f7e1f51bea4a51a49c6f53ea94fe2c924ff3efa42b91a5947911fb5bc7421","block": 146216079}
+}
